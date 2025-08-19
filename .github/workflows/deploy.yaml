@@ -23,7 +23,7 @@ jobs:
       - name: Deploy to VPS
         run: |
           ssh -o StrictHostKeyChecking=no ubuntu@54.38.159.177 << 'EOF'
-            cd /var/www/educon-backend   # folder where backend lives
+            cd /var/www/educontech-backend   # folder where backend lives
             git pull origin main
             npm install --production
             pm2 restart educon-backend || pm2 start index.js --name educon-backend
