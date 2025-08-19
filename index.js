@@ -79,7 +79,7 @@ const REGISTRATION_AMOUNT = 500;
 
 
 app.get('/', (req,res)=>{
-    res.status(200).json("Hello World");
+    res.status(200).json("Hello World Open");
 });
 
 app.post('/register',async (req,res)=>{
