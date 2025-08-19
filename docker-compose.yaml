@@ -1,0 +1,11 @@
+services:
+  db:
+    image: mysql:8.2
+    restart: always
+    ports:
+      - 3306:3306
+    environment:
+      MYSQL_DATABASE: user
+      MYSQL_USER: postgres
+      MYSQL_PASSWORD: admin
+      MYSQL_ROOT_PASSWORD: admin
